@@ -14,12 +14,6 @@ Queuing are the most frequently encountered problems in everyday life. For examp
 
 ![image](https://user-images.githubusercontent.com/103921593/203238265-176740b0-eae2-4772-90be-5449869ac9b0.png)
 
-
-
-
-## Experiment:
-
-
 ## Program
 
 ~~~
@@ -61,4 +55,5 @@ print("--------------------------------------------------------------")
 <img width="562" height="275" alt="image" src="https://github.com/user-attachments/assets/ef91da93-7f09-4295-9462-82808a8af650" />
 
 ## Result : 
-
+## Result :
+Thus, the multiple-server infinite-capacity **(M/M/c):(∞/FIFO)** Markovian queuing model was simulated and analyzed using Visual Components and Python. From the analytical and simulation outputs, the average number of materials in the system (Ls) is **0.95**, the average number of materials in the conveyor (Lq) is **0.15**, the average waiting time in the system (Ws) is **9.52 seconds**, and the average waiting time in the conveyor (Wq) is **1.52 seconds**.
